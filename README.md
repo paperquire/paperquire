@@ -42,8 +42,7 @@ Available for **macOS**, **Windows**, and **Linux**.
 **Homebrew (macOS):**
 
 ```bash
-brew tap paperquire/paperquire
-brew install --cask paperquire
+brew install --cask paperquire/paperquire/paperquire
 ```
 
 ### CLI Quick Start
