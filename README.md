@@ -57,9 +57,14 @@ paperquire templates list                          # list available templates
 
 See the full [CLI Reference](https://paperquire.com/docs/cli.html).
 
+### Community Templates
+
+Browse and share document templates in the [templates repo](https://github.com/paperquire/templates). Submit your own via pull request.
+
 ### Links
 
 - [paperquire.com](https://paperquire.com)
 - [Documentation](https://paperquire.com/docs/)
+- [Community Templates](https://github.com/paperquire/templates)
 - [Pricing](https://paperquire.com/pricing.html)
 - [Blog](https://paperquire.com/blog/)
